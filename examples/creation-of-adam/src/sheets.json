@@ -1,0 +1,12 @@
+{
+ "sky": {"kind":"sky","paper":[108,165,228],"rows":["cloud.0 cloud.1 cloud.2","cloud.3 cloud.4 heart lantern.0 lantern.1"]},
+ "lawn": {"kind":"wash"},
+ "water": {"kind":"wash"},
+ "main-poses": {"kind":"folk","rows":["adam","creator"],"lipBox":{"adam":[482,151,64,39],"creator":[405,711,68,42]},"eyes":{"adam":[453,95,485,93],"creator":[402,649,438,649]}},
+ "drapery": {"kind":"prop","rows":["mantle","slope sash"],"whole":["mantle","slope","sash"]},
+ "attendants": {"kind":"folk","rows":["curl bronze topknot lady gold","chestnut child tousled walnut back"],"behind":["back"]},
+ "fresco": {"kind":"prop","rows":["wash"],"whole":["wash"]},
+ "adam-turns": {"kind":"folk","rows":["adam-side adam-feet adam-back adam-head"],"behind":["adam-back","adam-head"],"lipBox":{"adam-feet":[883,273,63,38]},"eyes":{"adam-feet":[865,224,901,222]}},
+ "creator-turns": {"kind":"folk","rows":["creator-quarter creator-side creator-rear creator-back"],"behind":["creator-back"],"lipBox":{"creator-rear":[1548,279,15,43]},"eyes":{"creator-rear":[]}},
+ "relief": {"kind":"prop","rows":["shelf","ridge","hem"],"whole":["shelf","ridge","hem"]}
+}
